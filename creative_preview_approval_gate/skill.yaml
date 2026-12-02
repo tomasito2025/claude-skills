@@ -1,0 +1,24 @@
+name: creative_preview_approval_gate
+title: Creative Preview Approval Gate
+description: Produce one verified preview and get the user verdict before rendering a batch of designs or edited videos.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - efd11e74
+  - 4325856a
+  - f753322d
+  - 8d5832bf
+  - 6a2f6497
+  - '95837842'
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window after install, creative batch tasks that use this skill show a preview verdict before batch rendering and no batch is rejected in full by the user.
+    window_days: 30
+  needs_review: false
+  rationale: Two creative batches in the window were built at full scale and rejected in full. The Tomasito playa edit was rejected as horrible after QC found small subtitles over the mouth, empty inserts, timid zooms and burned in graphics in the source MP4s, with the clean master verified only after the build (efd11e74, 4325856a, f753322d). The 10 design Canva batch was rejected as desastre total with feedback 0 of 10 after generic templates had only their text changed, and the assistant admitted the error was enlarging to 10 instead of showing one first (8d5832bf, 6a2f6497, 95837842). No existing system skill covers a preview approval gate for design or video batches, so this new managed skill makes one verified preview and an explicit verdict the gate before any batch rendering, and requires clean master verification inside that preview.
+  review_after: 2026-12-25T19:19:22.149288+00:00
+  reviewed_at: 2026-11-25T19:19:22.149288+00:00
+  run_id: sirun_dd6ff19ae4e049a59b146e6374ba1e06

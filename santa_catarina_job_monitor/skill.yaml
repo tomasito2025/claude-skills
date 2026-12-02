@@ -1,0 +1,5 @@
+name: "santa_catarina_job_monitor"
+title: "Santa Catarina Job Monitor"
+description: "Check local Santa Catarina job sources for Grande Florianopolis and separate formal CLT roles from freelancer roles that are viable now."
+category: "Work and knowledge"
+include_in_prompt: false

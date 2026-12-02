@@ -1,0 +1,5 @@
+name: "tomas_job_applications_verified"
+title: "Verified Job Applications"
+description: "Apply to remote roles that meet the user's pay and fit criteria and count only applications confirmed with company and link."
+category: "Work and knowledge"
+include_in_prompt: false
